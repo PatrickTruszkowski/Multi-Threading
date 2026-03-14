@@ -17,6 +17,7 @@ typedef struct
 void* find_primes(void*);
 bool is_prime(int);
 
+// Added test comment.
 int main()
 {
     // Get the systems logical processor count.
